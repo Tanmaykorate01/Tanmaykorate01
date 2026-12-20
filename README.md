@@ -1,47 +1,59 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=100&section=header&text=TANMAY%20KORATE&fontSize=35&fontColor=E5E7EB&fontAlignY=55&desc=BACKEND%20ENGINEER%20%2F%20SYSTEMS%20THINKER&descSize=11&descColor=60A5FA&descAlignY=80" width="100%" />
-
-<br/>
-
-Building systems that stay calm when traffic gets loud.
-
-Java · Spring Boot · Python · C++ · MySQL
-
-<br/>
-
-GitHub  ·  LinkedIn
-
-</div>
-
-/ about
-
-I'm Tanmay — a backend engineer interested in building reliable software, thoughtful APIs, and systems that scale without unnecessary complexity.
-
-I believe good engineering is less about writing more code and more about making better decisions.
-
-/ technologies
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,python,cpp,mysql,sqlite,maven,git,github&theme=dark" />
+  <img src="./assets/profile-banner.svg" alt="Tanmay Korate — Backend Engineer" width="100%" />
 </p>
 
-/ principles
-01	Clarity over complexity
-02	Data integrity over shortcuts
-03	Reliability over cleverness
-/ activity
-
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Tanmaykorate01&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA" width="95%" />
+  <a href="https://github.com/Tanmaykorate01"><img src="https://img.shields.io/badge/FOCUS-BACKEND%20ENGINEERING-FFFFFF?style=flat-square&labelColor=111111&color=FFFFFF" alt="Backend engineering" /></a>
+  <img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-D4D4D4?style=flat-square&labelColor=111111&color=D4D4D4" alt="Building and learning" />
 </p>
 
-<div align="center">
+<br />
 
-THINK DEEPLY. BUILD SIMPLY.
+## `whoami`
 
-© TANMAY KORATE · ENGINEERING WITH INTENTION
+```yaml
+name: Tanmay Korate
+role: Backend Developer
+currently_focused_on:
+  - Java and Spring Boot services
+  - System design and databases
+  - Writing software that stays maintainable as it grows
+```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=2563EB&height=3&section=footer" width="100%" />
+I enjoy the part of engineering that people do not always see: shaping dependable APIs, thinking through edge cases, and turning a vague requirement into a system with a clear structure.
 
-</div>
+## `stack --current`
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,cpp,mysql,sqlite,flask,git,github,maven&theme=dark&perline=10" alt="Java, Spring Boot, Python, C++, MySQL, SQLite, Flask, Git, GitHub, Maven" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / Build</h3>
+      <p>Backend services, REST APIs, database-backed applications, and clean application structure.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / Improve</h3>
+      <p>System design, distributed systems, data structures, and production-minded problem solving.</p>
+    </td>
+  </tr>
+</table>
+
+## `principles.md`
+
+> **Make it clear. Make it reliable. Make it easy to improve.**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/01-Clean%20Architecture-FFFFFF?style=for-the-badge&labelColor=111111&color=FFFFFF" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/02-Thoughtful%20APIs-D4D4D4?style=for-the-badge&labelColor=111111&color=D4D4D4" alt="Thoughtful APIs" />
+  <img src="https://img.shields.io/badge/03-Continuous%20Learning-A3A3A3?style=for-the-badge&labelColor=111111&color=A3A3A3" alt="Continuous Learning" />
+</p>
+
+<br />
+
+<p align="center">
+  <sub>Designed with intent · Built one commit at a time</sub>
+</p>
+   this is how my github profile looks like its dead make it something crazy and it should look live
